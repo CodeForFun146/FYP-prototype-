@@ -1,0 +1,6 @@
+{
+  "name": "MedQueue OPD — Smart Hospital Queue & AI Wait-Time System",
+  "description": "Full-stack Smart Hospital Queue and Appointment Management System with real-time WebSocket queue sync, QR check-in, and an interactive Machine Learning waiting-time prediction & training engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
